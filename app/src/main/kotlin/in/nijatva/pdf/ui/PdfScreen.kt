@@ -1,4 +1,4 @@
-package in.nijatva.pdf.ui
+package `in`.nijatva.pdf.ui
 
 import android.graphics.Bitmap
 import android.net.Uri
@@ -32,8 +32,8 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import in.nijatva.pdf.R
-import in.nijatva.pdf.data.PdfDocument
+import `in`.nijatva.pdf.R
+import `in`.nijatva.pdf.data.PdfDocument
 
 @Composable
 fun PdfScreen() {
