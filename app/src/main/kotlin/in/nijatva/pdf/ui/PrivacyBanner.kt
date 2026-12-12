@@ -1,4 +1,4 @@
-package in.nijatva.pdf.ui
+package `in`.nijatva.pdf.ui
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -13,7 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import in.nijatva.pdf.R
+import `in`.nijatva.pdf.R
 
 /**
  * The banner SECURITY-POLICY.md 2.4 requires: the app's own permission truth, on screen.
